@@ -3,230 +3,199 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MotionCraft AR | Joseph Droney</title>
+  <title>MotionCraft AR — Joseph Droney</title>
+  <meta name="description" content="MotionCraft AR: gesture-based augmented reality on Snap Spectacles for K–2 fine motor skills, with a React teacher dashboard.">
+  <meta name="theme-color" content="#07080f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MotionCraft AR — Joseph Droney">
+  <meta property="og:description" content="MotionCraft AR: gesture-based augmented reality on Snap Spectacles for K–2 fine motor skills, with a React teacher dashboard.">
+  <meta property="og:url" content="https://joe-droney.github.io/motioncraft.html">
+  <meta property="og:image" content="https://joe-droney.github.io/assets/motioncraft-dashboard-sessions.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav">
-      <a class="logo" href="index.html">My Portfolio</a>
-      <div class="nav-links">
-        <a href="index.html#about">About</a>
-        <a href="index.html#courses">Courses</a>
-        <a href="index.html#showcase">Showcase</a>
-        <a href="motioncraft.html" aria-current="page">MotionCraft AR</a>
-        <a href="index.html#contact">Contact</a>
-      </div>
-    </nav>
-    <section class="hero">
-      <h1>MotionCraft AR</h1>
-      <p>Gesture-based augmented reality for fine motor skill practice in early elementary classrooms.</p>
-      <a class="cta" href="index.html#contact">Let's connect</a>
-    </section>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Joseph Droney, home">
+        <span class="brand__mark">JD</span>
+        <span>Joseph Droney</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="nav__cta" href="Joseph-Droney-Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+      </ul>
+    </div>
   </header>
-
-  <main>
-    <section class="panel motioncraft-panel">
-      <div class="motioncraft-hero">
-        <div>
-          <p class="section-kicker">Featured AR Project</p>
-          <h2>Snap Spectacles Classroom Experience</h2>
-          <p>
-            MotionCraft AR is a Snap Spectacles experience built to help K&ndash;2 students practice fine motor skills through guided, gesture-based activities that feel playful while producing useful classroom progress data.
-          </p>
-          <div class="motioncraft-actions">
-            <a class="project-link" href="motioncraft-ar-icon.svg" target="_blank" rel="noopener">View App Icon</a>
-            <a class="project-link" href="index.html#showcase">Back to Showcase</a>
-          </div>
-        </div>
-        <div class="motioncraft-device" aria-label="MotionCraft AR visual identity">
-          <img src="motioncraft-ar-icon.svg" alt="MotionCraft AR icon" loading="lazy">
-        </div>
+  <div class="progress" aria-hidden="true"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero-bg" aria-hidden="true"><div class="blob blob--1"></div><div class="blob blob--2"></div><div class="blob blob--3"></div></div>
+      <div class="container">
+        <a class="back-link" href="projects.html" data-reveal>&larr; All projects</a>
+        <span class="kicker" data-reveal>Featured AR project</span>
+        <h1 data-split>MotionCraft <span class="gradient-text">AR</span></h1>
+        <p class="page-hero__lede" data-reveal style="--d:300ms">Gesture-based augmented reality on Snap Spectacles that turns fine motor skill practice for K&ndash;2 students into playful activities&thinsp;&mdash;&thinsp;and useful progress data for teachers.</p>
+        <dl class="case-meta" data-stagger="80">
+          <div><dt>Role</dt><dd>Developer &amp; designer</dd></div>
+          <div><dt>Platform</dt><dd>Snap Spectacles + web dashboard</dd></div>
+          <div><dt>Stack</dt><dd>Lens Studio, TypeScript, Firebase, React</dd></div>
+          <div><dt>Watch</dt><dd><a href="#demo">Video walkthrough &darr;</a></dd></div>
+        </dl>
       </div>
-
-      <div class="motioncraft-grid">
-        <article class="motioncraft-card">
-          <h3>Problem</h3>
-          <p>
-            Early elementary classrooms need engaging ways to support motor development without creating extra manual tracking work for teachers.
-          </p>
-        </article>
-        <article class="motioncraft-card">
-          <h3>Build</h3>
-          <p>
-            I prototyped the Spectacles lens in Lens Studio using TypeScript, pairing hand-motion interactions with Firebase-backed session records.
-          </p>
-        </article>
-        <article class="motioncraft-card">
-          <h3>Teacher View</h3>
-          <p>
-            A React dashboard translates student sessions into progress snapshots so educators can review engagement patterns across exercises.
-          </p>
-        </article>
-      </div>
-
-      <div class="motioncraft-details">
-        <article>
-          <h3>Core Features</h3>
-          <ul class="project-points">
-            <li>Gesture-based AR activities designed around hand movement, tracing, and target selection.</li>
-            <li>Real-time session tracking for completed activities, attempts, and engagement signals.</li>
-            <li>Anonymized student records designed with classroom privacy expectations in mind.</li>
-          </ul>
-        </article>
-        <article>
-          <h3>Stack</h3>
-          <ul class="project-points">
-            <li>Lens Studio, TypeScript, Snap Spectacles</li>
-            <li>Firebase and Firestore for session persistence</li>
-            <li>React dashboard for teacher-facing reporting</li>
-          </ul>
-        </article>
-      </div>
-
-      <section class="motioncraft-hardware" aria-labelledby="motioncraft-hardware-title">
-        <div>
-          <p class="section-kicker">Hardware</p>
-          <h2 id="motioncraft-hardware-title">Built for Snap Spectacles</h2>
-          <p>
-            MotionCraft AR targets Snap Spectacles hardware, giving students a hands-free way to interact with classroom activities through wearable augmented reality.
-          </p>
-        </div>
-        <figure class="hardware-card">
-          <img src="assets/snap-spectacles-hardware.jpg" alt="Black Snap Spectacles hardware on a dark background" loading="lazy">
-        </figure>
-      </section>
-
-      <section class="motioncraft-team" aria-labelledby="motioncraft-team-title">
-        <div>
-          <p class="section-kicker">Team</p>
-          <h2 id="motioncraft-team-title">Team Members</h2>
-          <p>
-            MotionCraft AR was built as a classroom-focused AR project combining interaction design, education technology, and real-time progress tracking.
-          </p>
-        </div>
-        <article class="team-card">
-          <img src="assets/joseph-droney-headshot.jpeg" alt="Joseph Droney" loading="lazy">
-          <div>
-            <h3>Joseph Droney</h3>
-            <p>Developer and designer for the MotionCraft AR Spectacles prototype, Firebase session pipeline, and teacher dashboard experience.</p>
-          </div>
-        </article>
-      </section>
-
-      <section class="motioncraft-concept" aria-labelledby="motioncraft-concept-title">
-        <div>
-          <p class="section-kicker">Project Idea</p>
-          <h2 id="motioncraft-concept-title">Key Project Idea</h2>
-          <p>
-            MotionCraft AR uses short, repeatable AR activities to turn fine motor skill practice into measurable classroom sessions. Students interact with virtual objects through hand movement, while teachers can review activity type, score, duration, and engagement data from a dashboard.
-          </p>
-        </div>
-
-        <div class="concept-card-grid">
-          <article class="concept-card">
-            <h3>Student Experience</h3>
-            <p>
-              Activities are designed to be simple enough for K&ndash;2 students to start quickly, with visual targets that encourage reaching, selecting, aiming, tracing, and controlled movement.
-            </p>
-          </article>
-          <article class="concept-card">
-            <h3>Teacher Insight</h3>
-            <p>
-              Session records give educators a lightweight way to monitor participation and progress without interrupting class flow.
-            </p>
-          </article>
-          <article class="concept-card">
-            <h3>Privacy-Aware Tracking</h3>
-            <p>
-              The data model focuses on anonymized student IDs, activity names, scores, and durations instead of unnecessary personal information.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="motioncraft-concept" aria-labelledby="motioncraft-design-title">
-        <div>
-          <p class="section-kicker">Conceptual Designs</p>
-          <h2 id="motioncraft-design-title">Interaction Concepts</h2>
-          <p>
-            The concept explores two complementary activity types: matching and basketball. Matching emphasizes controlled selection and recall, while basketball emphasizes aiming, timing, and repeat attempts.
-          </p>
-        </div>
-
-        <div class="concept-card-grid concept-card-grid--activities">
-          <article class="concept-card">
-            <h3>Matching Game</h3>
-            <p>
-              A grid of concealed cards supports scanning, selection, and repeated gesture control. The interface tracks completion time and score for each session.
-            </p>
-          </article>
-          <article class="concept-card">
-            <h3>Basketball Activity</h3>
-            <p>
-              A virtual hoop and ball create an aiming task where students practice hand positioning, movement control, and repeated motor planning.
-            </p>
-          </article>
-          <article class="concept-card">
-            <h3>Snippy Fingers</h3>
-            <p>
-              A scissor-gesture activity where young learners practice opening and closing their fingers like scissors to snip objects on screen. Kids cut along dotted lines or snip falling shapes while getting real-time visual feedback through Snap Spectacles.
-            </p>
-          </article>
-          <article class="concept-card">
-            <h3>Letter Tracing</h3>
-            <p>
-              An AR handwriting-readiness activity that guides K&ndash;2 students through tracing uppercase and lowercase letters in mid-air, using hand tracking to build muscle memory and stroke sequencing for pencil-and-paper writing.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="motioncraft-demo" aria-labelledby="motioncraft-demo-title">
-        <div class="motioncraft-gallery__header">
-          <p class="section-kicker">Demo</p>
-          <h2 id="motioncraft-demo-title">MotionCraft AR Video Walkthrough</h2>
-          <p>
-            This demo shows the MotionCraft AR experience in action, including how the activities and classroom dashboard fit together.
-          </p>
-        </div>
-        <div class="video-embed">
-          <iframe
-            src="https://www.youtube.com/embed/k_gFq4q_U04"
-            title="MotionCraft AR demo video"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-          </iframe>
-        </div>
-      </section>
-
-      <section class="motioncraft-gallery" aria-labelledby="motioncraft-gallery-title">
-        <div class="motioncraft-gallery__header">
-          <p class="section-kicker">Screenshots</p>
-          <h2 id="motioncraft-gallery-title">Product Screens</h2>
-          <p>
-            These screens show the teacher dashboard session log and two AR activities from the MotionCraft experience.
-          </p>
-        </div>
-
-        <figure class="motioncraft-shot motioncraft-shot--wide">
-          <img src="assets/motioncraft-dashboard-sessions.png" alt="MotionCraft AR teacher dashboard showing session records, activities, scores, and durations" loading="lazy">
-          <figcaption>Teacher dashboard session log with Firestore-backed activity records.</figcaption>
-        </figure>
-
-        <div class="motioncraft-shot-grid">
-          <figure class="motioncraft-shot">
-            <img src="assets/motioncraft-matching-game.png" alt="MotionCraft AR matching game activity start screen" loading="lazy">
-            <figcaption>Matching game activity for gesture-based selection practice.</figcaption>
-          </figure>
-          <figure class="motioncraft-shot">
-            <img src="assets/motioncraft-basketball.png" alt="MotionCraft AR basketball game activity with hoop, score, timer, and ball" loading="lazy">
-            <figcaption>Basketball activity with score, timer, and hand-driven interaction target.</figcaption>
-          </figure>
-        </div>
-      </section>
     </section>
+
+    <div class="container">
+      <div class="case-cover case-cover--icon" data-reveal="scale">
+        <img src="motioncraft-ar-icon.svg" alt="MotionCraft AR app icon" data-parallax="0.08">
+      </div>
+
+      <section class="case-section">
+        <div class="case-section__label" data-reveal><span class="kicker">01 &middot; Overview</span><h2>Problem, build, result</h2></div>
+        <div class="case-section__body">
+          <p data-reveal>Early elementary classrooms need engaging ways to support motor development without creating extra manual tracking work for teachers. MotionCraft AR uses short, repeatable AR activities to turn practice into measurable classroom sessions.</p>
+          <div class="card-grid" data-stagger="100">
+            <article class="card"><div class="card__icon">P</div><h3>Problem</h3><p>Kids need motor-skill practice that feels like play; teachers need progress data without the paperwork.</p></article>
+            <article class="card"><div class="card__icon">B</div><h3>Build</h3><p>I prototyped the Spectacles lens in Lens Studio using TypeScript, pairing hand-motion interactions with Firebase-backed session records.</p></article>
+            <article class="card"><div class="card__icon">T</div><h3>Teacher view</h3><p>A React dashboard translates student sessions into progress snapshots so educators can review engagement across exercises.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section__label" data-reveal><span class="kicker">02 &middot; Concept</span><h2>Key project idea</h2></div>
+        <div class="case-section__body">
+          <p data-reveal>Students interact with virtual objects through hand movement, while teachers can review activity type, score, duration, and engagement data from a dashboard.</p>
+          <div class="card-grid" data-stagger="100">
+            <article class="card"><h3>Student experience</h3><p>Activities are simple enough for K&ndash;2 students to start quickly, with visual targets that encourage reaching, selecting, aiming, tracing, and controlled movement.</p></article>
+            <article class="card"><h3>Teacher insight</h3><p>Session records give educators a lightweight way to monitor participation and progress without interrupting class flow.</p></article>
+            <article class="card"><h3>Privacy-aware tracking</h3><p>The data model focuses on anonymized student IDs, activity names, scores, and durations instead of unnecessary personal information.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section__label" data-reveal><span class="kicker">03 &middot; Activities</span><h2>Interaction concepts</h2></div>
+        <div class="case-section__body">
+          <p data-reveal>Four activity types, each targeting a different motor skill&thinsp;&mdash;&thinsp;from controlled selection and recall to aiming, timing, and stroke sequencing.</p>
+          <div class="card-grid card-grid--2" data-stagger="100">
+            <article class="card"><div class="card__icon">01</div><h3>Matching Game</h3><p>A grid of concealed cards supports scanning, selection, and repeated gesture control. Tracks completion time and score for each session.</p></article>
+            <article class="card"><div class="card__icon">02</div><h3>Basketball</h3><p>A virtual hoop and ball create an aiming task where students practice hand positioning, movement control, and repeated motor planning.</p></article>
+            <article class="card"><div class="card__icon">03</div><h3>Snippy Fingers</h3><p>A scissor-gesture activity: kids open and close their fingers to cut along dotted lines or snip falling shapes, with real-time visual feedback.</p></article>
+            <article class="card"><div class="card__icon">04</div><h3>Letter Tracing</h3><p>Students trace uppercase and lowercase letters in mid-air, using hand tracking to build muscle memory and stroke sequencing for pencil-and-paper writing.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="demo">
+        <div class="case-section__label" data-reveal><span class="kicker">04 &middot; Demo</span><h2>Video walkthrough</h2></div>
+        <div class="case-section__body">
+          <p data-reveal>The MotionCraft AR experience in action, including how the activities and classroom dashboard fit together.</p>
+          <div class="video" data-reveal="scale">
+            <iframe src="https://www.youtube-nocookie.com/embed/k_gFq4q_U04" title="MotionCraft AR demo video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section__label" data-reveal><span class="kicker">05 &middot; Screens</span><h2>Product screens</h2></div>
+        <div class="case-section__body">
+          <p data-reveal>The teacher dashboard session log and two AR activities. Click any screen to enlarge it.</p>
+          <div class="gallery">
+            <figure class="shot wide" data-reveal>
+              <img src="assets/motioncraft-dashboard-sessions.webp" data-zoom="assets/motioncraft-dashboard-sessions.png" alt="MotionCraft AR teacher dashboard showing session records, activities, scores, and durations" loading="lazy">
+              <figcaption>Teacher dashboard session log with Firestore-backed activity records.</figcaption>
+            </figure>
+            <figure class="shot shot--tall" data-reveal>
+              <img src="assets/motioncraft-matching-game.webp" alt="MotionCraft AR matching game activity start screen" loading="lazy">
+              <figcaption>Matching game for gesture-based selection practice.</figcaption>
+            </figure>
+            <figure class="shot shot--tall" data-reveal style="--d:120ms">
+              <img src="assets/motioncraft-basketball.webp" alt="MotionCraft AR basketball activity with hoop, score, timer, and ball" loading="lazy">
+              <figcaption>Basketball with score, timer, and a hand-driven target.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section__label" data-reveal><span class="kicker">06 &middot; Tech</span><h2>Hardware &amp; stack</h2></div>
+        <div class="case-section__body">
+          <p data-reveal>MotionCraft AR targets Snap Spectacles, giving students a hands-free way to interact with classroom activities through wearable augmented reality.</p>
+          <div class="card-grid" data-stagger="100">
+            <article class="card">
+              <h3>Core features</h3>
+              <ul>
+                <li>Gesture-based AR activities built around hand movement, tracing, and target selection.</li>
+                <li>Real-time session tracking for completed activities, attempts, and engagement signals.</li>
+                <li>Anonymized student records designed with classroom privacy in mind.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Stack</h3>
+              <ul>
+                <li>Lens Studio, TypeScript, Snap Spectacles</li>
+                <li>Firebase &amp; Firestore for session persistence</li>
+                <li>React dashboard for teacher-facing reporting</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section__label" data-reveal><span class="kicker">07 &middot; Team</span><h2>Who built it</h2></div>
+        <div class="case-section__body">
+          <div class="person" data-reveal>
+            <img src="assets/joseph-droney-headshot.webp" alt="Joseph Droney" loading="lazy">
+            <div>
+              <h3>Joseph Droney</h3>
+              <p>Developer and designer for the Spectacles prototype, Firebase session pipeline, and teacher dashboard experience.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    
+    <div class="container">
+      <a class="next-project" href="whats-your-cut.html" data-reveal>
+        <span class="kicker">Next project</span>
+        <span class="next-project__title">What&rsquo;s Your Cut <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
   </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-cta" data-reveal>
+        <span class="kicker">Contact</span>
+        <h2>Let&rsquo;s build<br><span class="gradient-text">something.</span></h2>
+        <p>Open to internships, collaborations, and conversations about product ideas, AR, and building software people enjoy using.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="mailto:jadroney7@gmail.com">Email me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="Joseph-Droney-Resume.pdf" target="_blank" rel="noopener">Download résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Joseph Droney &middot; Rochester &amp; the Finger Lakes, NY</span>
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/Joseph-Droney" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.7 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4V9Z"/></svg> LinkedIn</a></li>
+          <li><a href="https://github.com/joe-droney" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg> GitHub</a></li>
+          <li><a href="mailto:jadroney7@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Email</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>

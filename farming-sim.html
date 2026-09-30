@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farming Simulator — Joseph Droney</title>
+  <meta name="description" content="A Java farming game rebuilt in React — playable in the browser.">
+  <meta name="theme-color" content="#07080f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Farming Simulator — Joseph Droney">
+  <meta property="og:description" content="A Java farming game rebuilt in React — playable in the browser.">
+  <meta property="og:url" content="https://joe-droney.github.io/farming-sim.html">
+  <meta property="og:image" content="https://joe-droney.github.io/assets/joseph-droney-headshot.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Joseph Droney, home">
+        <span class="brand__mark">JD</span>
+        <span>Joseph Droney</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="nav__cta" href="Joseph-Droney-Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+      </ul>
+    </div>
+  </header>
+  <div class="progress" aria-hidden="true"></div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="hero-bg" aria-hidden="true"><div class="blob blob--1"></div><div class="blob blob--2"></div><div class="blob blob--3"></div></div>
+      <div class="container">
+        <a class="back-link" href="projects.html" data-reveal>&larr; All projects</a>
+        <span class="kicker" data-reveal>Game &middot; Playable</span>
+        <h1 data-split>Farming <span class="gradient-text">Simulator</span></h1>
+        <p class="page-hero__lede" data-reveal style="--d:300ms">A Java graphics-based desktop farming game, rebuilt in React so it runs in the browser&thinsp;&mdash;&thinsp;planting, rain cooldowns, and the race-against-the-clock harvest loop intact.</p>
+        <dl class="case-meta" data-stagger="80">
+          <div><dt>Original</dt><dd>Java (desktop graphics)</dd></div>
+          <div><dt>Web port</dt><dd>React with hooks</dd></div>
+          <div><dt>Season</dt><dd>2 minutes, 40 plots</dd></div>
+          <div><dt>Source</dt><dd><a href="#source">Download Java &darr;</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="case-section" style="border-top:0">
+        <div class="case-section__label" data-reveal><span class="kicker">01 &middot; Play</span><h2>Try a season</h2></div>
+        <div class="case-section__body">
+          <div class="farm-stage">
+            <div data-reveal="scale">
+              <div id="farming-sim-root"><noscript>Enable JavaScript to play the farming simulator.</noscript></div>
+            </div>
+            <div class="card-grid" data-stagger="100" style="grid-template-columns:1fr">
+              <article class="card"><div class="card__icon">1</div><h3>Plant</h3><p>Each click seeds the next empty plot. Planting starts the 2:00 season clock.</p></article>
+              <article class="card"><div class="card__icon">2</div><h3>Rain</h3><p>Instantly ripens everything growing&thinsp;&mdash;&thinsp;then needs 30 seconds to recharge.</p></article>
+              <article class="card"><div class="card__icon">3</div><h3>Harvest</h3><p>Golden crops are ready. Each one is worth 10 points. Beat your high score before time runs out.</p></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section__label" data-reveal><span class="kicker">02 &middot; Build</span><h2>From Java to React</h2></div>
+        <div class="case-section__body">
+          <p data-reveal>The original game draws its field with Java graphics on the desktop. For the web version I rebuilt the game loop with React hooks: crop states, score, weather, and a global timer all live on the client, with separate intervals for the clock, crop growth, and the rain cooldown.</p>
+          <div class="card-grid" data-stagger="100">
+            <article class="card"><h3>State</h3><p>40 plots, each <code>empty</code>, <code>growing</code> (with progress), or <code>ready</code>.</p></article>
+            <article class="card"><h3>Game loop</h3><p><code>useEffect</code> intervals tick the timer and grow crops faster while it rains.</p></article>
+            <article class="card"><h3>Derived data</h3><p><code>useMemo</code> counts empty, growing, and ready plots to enable or disable controls.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="source">
+        <div class="case-section__label" data-reveal><span class="kicker">03 &middot; Source</span><h2>Play it on desktop</h2></div>
+        <div class="case-section__body">
+          <p data-reveal>Grab the original Java source to compile and run the native desktop version.</p>
+          <div class="btn-row" data-reveal style="margin-top:1.5rem">
+            <a class="btn btn--primary" href="assets/FarmingSimulator.java" download>Main class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+            <a class="btn btn--ghost" href="assets/MainMenu.java" download>Menu class <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+          </div>
+        </div>
+      </section>
+    </div>
+    
+    <div class="container">
+      <a class="next-project" href="motioncraft.html" data-reveal>
+        <span class="kicker">Next project</span>
+        <span class="next-project__title">MotionCraft AR <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-cta" data-reveal>
+        <span class="kicker">Contact</span>
+        <h2>Let&rsquo;s build<br><span class="gradient-text">something.</span></h2>
+        <p>Open to internships, collaborations, and conversations about product ideas, AR, and building software people enjoy using.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="mailto:jadroney7@gmail.com">Email me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="Joseph-Droney-Resume.pdf" target="_blank" rel="noopener">Download résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Joseph Droney &middot; Rochester &amp; the Finger Lakes, NY</span>
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/Joseph-Droney" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.7 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4V9Z"/></svg> LinkedIn</a></li>
+          <li><a href="https://github.com/joe-droney" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg> GitHub</a></li>
+          <li><a href="mailto:jadroney7@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Email</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/vendor/react.production.min.js" defer></script>
+  <script src="js/vendor/react-dom.production.min.js" defer></script>
+  <script src="js/farming-sim.js" defer></script>
+</body>
+</html>

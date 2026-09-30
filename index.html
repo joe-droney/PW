@@ -3,501 +3,180 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
+  <title>Joseph Droney — CS + Math at the University of Rochester</title>
+  <meta name="description" content="Portfolio of Joseph Droney, a first-generation Computer Science and Mathematics student at the University of Rochester building AR, web, and game projects.">
+  <meta name="theme-color" content="#07080f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Joseph Droney — CS + Math at the University of Rochester">
+  <meta property="og:description" content="Portfolio of Joseph Droney, a first-generation Computer Science and Mathematics student at the University of Rochester building AR, web, and game projects.">
+  <meta property="og:url" content="https://joe-droney.github.io/">
+  <meta property="og:image" content="https://joe-droney.github.io/assets/joseph-droney-headshot.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav">
-      <a class="logo" href="#top">My Portfolio</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#courses">Courses</a>
-        <a href="#showcase">Showcase</a>
-        <a class="open-motioncraft" href="./motioncraft.html" target="_blank" rel="noopener">MotionCraft AR</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-    <section class="hero" id="top">
-      <h1>Hello, I'm Joseph Droney</h1>
-      <p>First-generation Computer Science student at the University of Rochester (Class of 2027) </p>
-      <a class="cta" href="#contact">Let's connect</a>
-    </section>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Joseph Droney, home">
+        <span class="brand__mark">JD</span>
+        <span>Joseph Droney</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="nav__cta" href="Joseph-Droney-Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+      </ul>
+    </div>
   </header>
-
-  <main>
-    <section class="panel" id="about">
-      <h2>About Me</h2>
-      <p>
-        I'm a Bausch &amp; Lomb Science Award recipient and first-generation scholar who thrives on transforming complex ideas into approachable, resilient software.
-      </p>
-      <p>
-        Balancing lifeguarding, substitute teaching, and fraternity leadership has sharpened my ability to stay calm under pressure, communicate clearly, and iterate quickly when people are counting on me.
-      </p>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"><div class="blob blob--1"></div><div class="blob blob--2"></div><div class="blob blob--3"></div></div>
+      <div class="container hero__grid">
+        <div>
+          <span class="kicker" data-reveal>CS + Math &middot; University of Rochester &rsquo;27</span>
+          <h1 data-split>Joseph <span class="gradient-text">Droney</span></h1>
+          <p class="hero__lede" data-reveal style="--d:450ms">
+            First-generation computer science student turning complex ideas into approachable, resilient software&thinsp;&mdash;&thinsp;from AR tools for classrooms to games you can play in the browser.
+          </p>
+          <div class="btn-row" data-reveal style="--d:600ms">
+            <a class="btn btn--primary" href="#work">See my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost" href="Joseph-Droney-Resume.pdf" target="_blank" rel="noopener">Résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+          </div>
+        </div>
+        <div class="hero__photo" data-reveal="scale" style="--d:250ms">
+          <div class="hero__photo-frame">
+            <img src="assets/joseph-droney-headshot.webp" alt="Portrait of Joseph Droney smiling in a blue shirt" width="1200" height="799" data-parallax="0.06" fetchpriority="high">
+          </div>
+          <span class="float-badge float-badge--a"><span class="dot"></span> Open to internships</span>
+          <span class="float-badge float-badge--b"><span class="dot" style="background:#facc15;box-shadow:0 0 10px #facc15"></span> Bausch &amp; Lomb Science Award</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#now" aria-label="Scroll down">Scroll <span></span></a>
     </section>
 
-    <section class="panel" id="courses">
-      <h2>Coursework Highlights</h2>
-      <div class="courses-grid">
-        <article class="course">
-          <h3>Computer Science</h3>
-          <ul>
-            <li>Data Structures &amp; Algorithms</li>
-            <li>Artificial Intelligence</li>
-            <li>Computer Organization &amp; Computer Models</li>
-            <li>Computation &amp; Formal Systems</li>
-            <li>Introduction to Computer Science</li>
-            <li>AR/VR Interaction and Design</li>
-            <li>Mobile App development (Android)</li>
-            <li>Design &amp; Analysis of Efficient Algorithms</li>
-          </ul>
-        </article>
-        <article class="course">
-          <h3>Mathematics &amp; Theory</h3>
-          <ul>
-            <li>Calculus I &amp; II, Multivariable Calculus</li>
-            <li>Linear Algebra &amp; Differential Equations</li>
-            <li>Discrete Mathematics</li>
-            <li>Introduction to Probability</li>
-          </ul>
-        </article>
-        <article class="course">
-          <h3>Academic Distinctions</h3>
-          <ul>
-            <li>First Generation Scholar</li>
-            <li>Bausch &amp; Lomb Science Award</li>
-            <li>Active pursuit of AI-driven, human-centered product design</li>
-          </ul>
-        </article>
+    <section class="now" id="now" aria-label="At a glance">
+      <div class="container now__inner" data-stagger="100">
+        <div class="now__item"><div class="now__label">Studying</div><div class="now__value">B.S. Computer Science &amp; Mathematics</div></div>
+        <div class="now__item"><div class="now__label">Graduating</div><div class="now__value">May 2027</div></div>
+        <div class="now__item"><div class="now__label">Recognition</div><div class="now__value">First-Generation Scholar</div></div>
+        <div class="now__item"><div class="now__label">Leading</div><div class="now__value">VP, Delta Kappa Epsilon</div></div>
       </div>
     </section>
 
-    <section class="panel" id="experience">
-      <h2>Experience</h2>
-      <div class="stacked-list">
-        <article class="stacked-card">
-          <header>
-            <div>
-              <h3>Lifeguard</h3>
-              <p class="role-meta">University of Rochester Goergen Athletic Center &bull; Rochester, NY</p>
-            </div>
-            <span class="role-dates">Oct 2023 &ndash; Present</span>
-          </header>
-          <ul>
-            <li>Monitor the safety of 25+ swimmers per shift, enforcing facility guidelines and emergency protocols.</li>
-            <li>Complete 30+ hours of certified lifeguard and emergency response training each year to stay deployment ready.</li>
-            <li>Respond to potential safety incidents calmly, coordinating with staff to keep the pool environment secure.</li>
-          </ul>
-        </article>
-        <article class="stacked-card">
-          <header>
-            <div>
-              <h3>Substitute Teacher</h3>
-              <p class="role-meta">Penn Yan Central School District &bull; Penn Yan, NY</p>
-            </div>
-            <span class="role-dates">May 2024 &ndash; Present</span>
-          </header>
-          <ul>
-            <li>Lead classrooms of up to 20 students across PreK-5, maintaining continuity of instruction during teacher absences.</li>
-            <li>Adapt to new subjects and lesson plans on short notice, ensuring smooth transitions and consistent learning outcomes.</li>
-            <li>Use TouchChat assistive communication software to support students with special needs and sustain engagement.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div data-reveal>
+            <span class="kicker">Selected work</span>
+            <h2>Things I&rsquo;ve built</h2>
+          </div>
+          <a class="link-arrow" href="projects.html" data-reveal>All projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
 
-    <section class="panel" id="leadership">
-      <h2>Leadership</h2>
-      <div class="stacked-list">
-        <article class="stacked-card">
-          <header>
-            <div>
-              <h3>Vice President</h3>
-              <p class="role-meta">Delta Kappa Epsilon &bull; University of Rochester</p>
+        <div class="work-grid">
+          <a class="work-card work-card--feature" href="motioncraft.html" data-reveal>
+            <span class="work-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            <div class="work-card__media">
+              <img src="assets/motioncraft-dashboard-sessions.webp" alt="MotionCraft AR teacher dashboard showing session records" loading="lazy">
             </div>
-            <span class="role-dates">Jan 2025 &ndash; Present</span>
-          </header>
-          <ul>
-            <li>Coordinate chapter event registration and logistics for social, philanthropic, and alumni functions with 100% policy compliance.</li>
-            <li>Manage alumni outreach to connect brothers with mentorship, networking, and internship opportunities.</li>
-          </ul>
-        </article>
-        <article class="stacked-card">
-          <header>
-            <div>
-              <h3>Recruitment Chair</h3>
-              <p class="role-meta">Delta Kappa Epsilon &bull; University of Rochester</p>
+            <div class="work-card__body">
+              <span class="work-card__meta">Augmented reality &middot; EdTech</span>
+              <h3>MotionCraft AR</h3>
+              <p>A Snap Spectacles experience that helps K&ndash;2 students build fine motor skills through gesture-based games, with a live teacher dashboard for tracking progress.</p>
+              <ul class="chip-list">
+                <li class="chip">Lens Studio</li><li class="chip">TypeScript</li><li class="chip">Firebase</li><li class="chip">React</li>
+              </ul>
             </div>
-            <span class="role-dates">Aug 2024 &ndash; Present</span>
-          </header>
-          <ul>
-            <li>Direct semester-long recruitment campaigns through targeted outreach, tabling, and one-on-one follow-ups.</li>
-            <li>Deliver persuasive value-proposition pitches that consistently meet or exceed chapter bid goals.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+          </a>
 
-    <section class="panel" id="skills">
-      <h2>Skills</h2>
-      <div class="skills-grid">
-        <article class="skill-card">
-          <h3>Languages</h3>
-          <ul>
-            <li>Java, Python, C, TypeScript, C#, Kotlin</li>
-            <li>SQL, LISP</li>
-            <li>HTML &amp; CSS</li>
-          </ul>
-        </article>
-        <article class="skill-card">
-          <h3>Tools</h3>
-          <ul>
-            <li>VS Code, Terminal, GitHub, JDK, Lens Studio, Unity, Android Studio</li>
-            <li>Microsoft 365 &amp; macOS ecosystems</li>
-            <li>Custom PC building &amp; maintenance</li>
-          </ul>
-        </article>
-        <article class="skill-card">
-          <h3>Communication</h3>
-          <ul>
-            <li>Leadership facilitation &amp; event logistics</li>
-            <li>Mentoring peers across technical topics</li>
-            <li>Elementary proficiency in Spanish</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+          <a class="work-card" href="whats-your-cut.html" data-reveal>
+            <span class="work-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            <div class="work-card__media">
+              <img src="assets/steak.webp" alt="Close-up of marbled raw steak" loading="lazy" style="object-position:center 40%">
+            </div>
+            <div class="work-card__body">
+              <span class="work-card__meta">Web app &middot; Algorithm</span>
+              <h3>What&rsquo;s Your Cut</h3>
+              <p>A tongue-in-cheek calculator that turns your stats into a &ldquo;marbling score&rdquo; and matches you with one of five cuts of beef.</p>
+              <ul class="chip-list"><li class="chip">JavaScript</li><li class="chip">HTML/CSS</li></ul>
+            </div>
+          </a>
 
-    <section class="panel" id="showcase">
-      <h2>Project Showcase</h2>
-      <p>Here’s a closer look at a few recent builds across web, games, and classroom-focused AR.</p>
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-details">
-            <h3>What’s Your Cut</h3>
-            <p>
-              A steak recommendation experience that calculates a personalized marbling score and routes users to the best cut using an algorithm based off of BMI and gender.
-            </p>
-            <div class="project-actions">
-              <a class="project-link" href="https://joe-droney.github.io/index1.html">Open Live Demo</a>
-            </div>
-          </div>
-          <div class="project-preview" aria-label="What’s Your Cut project preview">
-            <iframe src="https://joe-droney.github.io/index1.html" title="What’s Your Cut embedded demo" loading="lazy"></iframe>
-          </div>
-        </article>
-        <article class="project-card project-card--static">
-          <div class="project-details">
-            <h3>MotionCraft AR</h3>
-            <p>
-              An augmented reality app for Snap Spectacles designed to support fine motor skill development in K&ndash;2 students through gesture-based interactive exercises.
-            </p>
-            <ul class="project-points">
-              <li>Built with Lens Studio (TypeScript) and Firebase/Firestore for real-time session tracking with FERPA-compliant anonymized data practices.</li>
-              <li>Features a React teacher dashboard giving educators visibility into student engagement and progress across exercises.</li>
-            </ul>
-            <div class="project-actions">
-              <a class="project-link open-motioncraft" href="./motioncraft.html" target="_blank" rel="noopener">View Case Study</a>
-            </div>
-          </div>
-          <div class="project-preview project-preview--motioncraft" aria-label="MotionCraft AR app icon">
-            <img src="motioncraft-ar-icon.svg" alt="MotionCraft AR icon" loading="lazy">
-          </div>
-        </article>
-        <article class="project-card project-card--static">
-          <div class="project-details">
-            <h3>Portfolio Website</h3>
-            <p>
-              Designed and coded this responsive personal site in HTML and CSS to showcase projects, leadership, and on-campus impact.
-            </p>
-            <ul class="project-points">
-              <li>Iterated via GitHub with version control for continuous updates and deployments.</li>
-              <li>Optimized navigation and content hierarchy for quick access to resume and contact info.</li>
-            </ul>
-            <div class="project-actions">
-              <a class="project-link" href="#top">Explore Live Site</a>
-            </div>
-          </div>
-          <div class="project-preview project-preview--static" aria-hidden="true">
-            <span>HTML&nbsp;&bull;&nbsp;CSS&nbsp;&bull;&nbsp;GitHub</span>
-          </div>
-        </article>
-        <article class="project-card project-card--react">
-          <div class="project-details">
-            <h3>Farming Simulator (Java &amp; React)</h3>
-            <p>
-              Brought a Java graphics-based desktop farming game to the web with a React rebuild that preserves planting, rain cooldowns, and the race-against-the-clock harvest loop.
-            </p>
-            <ul class="project-points">
-              <li>Manages crop states, score, weather, and a global timer entirely on the client using hooks.</li>
-              <li>Pairs the in-browser experience with downloadable Java source for native desktop play.</li>
-            </ul>
-            <div class="project-actions">
-              <a class="project-link" href="Farming%20Sim/FarmingSimulator-2.java" download>Download Main Class</a>
-              <a class="project-link" href="Farming%20Sim/MainMenu.java" download>Download Menu Class</a>
-            </div>
-          </div>
-          <div class="project-preview project-preview--react" aria-live="polite">
-            <div class="farming-sim-wrapper" id="farming-sim-play">
-              <div id="farming-sim-root">
-                <noscript>Enable JavaScript to interact with the farming simulator.</noscript>
+          <a class="work-card" href="farming-sim.html" data-reveal style="--d:120ms">
+            <span class="work-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            <div class="work-card__media">
+              <div class="art art--farm" aria-hidden="true">
+                <div class="mini-field"><i class="" style="--h:50%;--d:0.00s"></i><i class="" style="--h:35%;--d:0.12s"></i><i class="" style="--h:60%;--d:0.24s"></i><i class="ready" style="--h:75%;--d:0.36s"></i><i class="ready" style="--h:70%;--d:0.48s"></i><i class="ready" style="--h:70%;--d:0.60s"></i><i class="ready" style="--h:70%;--d:0.72s"></i><i class="" style="--h:0%;--d:0.84s"></i><i class="" style="--h:60%;--d:0.00s"></i><i class="" style="--h:60%;--d:0.12s"></i><i class="" style="--h:0%;--d:0.24s"></i><i class="" style="--h:35%;--d:0.36s"></i><i class="" style="--h:0%;--d:0.48s"></i><i class="ready" style="--h:70%;--d:0.60s"></i><i class="ready" style="--h:70%;--d:0.72s"></i><i class="" style="--h:35%;--d:0.84s"></i><i class="" style="--h:75%;--d:0.00s"></i><i class="" style="--h:0%;--d:0.12s"></i><i class="ready" style="--h:70%;--d:0.24s"></i><i class="" style="--h:0%;--d:0.36s"></i><i class="" style="--h:35%;--d:0.48s"></i><i class="" style="--h:0%;--d:0.60s"></i><i class="" style="--h:70%;--d:0.72s"></i><i class="" style="--h:50%;--d:0.84s"></i><i class="" style="--h:60%;--d:0.00s"></i><i class="" style="--h:35%;--d:0.12s"></i><i class="ready" style="--h:70%;--d:0.24s"></i><i class="" style="--h:50%;--d:0.36s"></i><i class="" style="--h:70%;--d:0.48s"></i><i class="" style="--h:35%;--d:0.60s"></i><i class="" style="--h:0%;--d:0.72s"></i><i class="ready" style="--h:70%;--d:0.84s"></i></div>
               </div>
             </div>
-          </div>
-        </article>
+            <div class="work-card__body">
+              <span class="work-card__meta">Game &middot; Playable</span>
+              <h3>Farming Simulator</h3>
+              <p>A Java desktop game rebuilt in React so you can plant, call in rain, and race the clock to harvest&thinsp;&mdash;&thinsp;right in your browser.</p>
+              <ul class="chip-list"><li class="chip">Java</li><li class="chip">React</li><li class="chip">Hooks</li></ul>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Java</span><span>Python</span><span>TypeScript</span><span>Kotlin</span><span>C</span><span>C#</span><span>React</span><span>Firebase</span><span>Lens Studio</span><span>Unity</span><span>Android Studio</span><span>SQL</span>
+        <span>Java</span><span>Python</span><span>TypeScript</span><span>Kotlin</span><span>C</span><span>C#</span><span>React</span><span>Firebase</span><span>Lens Studio</span><span>Unity</span><span>Android Studio</span><span>SQL</span>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container teaser-grid" data-stagger="120">
+        <a class="teaser" href="about.html">
+          <span class="kicker">About</span>
+          <h3>Lifeguard, teacher, builder.</h3>
+          <p>How lifeguarding, substitute teaching, and leading a fraternity shape the way I design and ship software.</p>
+          <span class="link-arrow">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="teaser__num" aria-hidden="true">01</span>
+        </a>
+        <a class="teaser" href="experience.html">
+          <span class="kicker">Experience</span>
+          <h3>Where I&rsquo;ve worked &amp; led.</h3>
+          <p>A timeline of my roles at the University of Rochester, Penn Yan Central School District, and Delta Kappa Epsilon.</p>
+          <span class="link-arrow">View timeline <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="teaser__num" aria-hidden="true">02</span>
+        </a>
+      </div>
+    </section>
   </main>
 
-  <footer class="panel" id="contact">
-    <h2>Let's Connect</h2>
-    <p>Reach out for collaborations, internships, or a quick chat about product ideas and campus initiatives.</p>
-    <div class="contact-links">
-      <a href="mailto:jadroney7@gmail.com">jadroney7@gmail.com</a>
-      <a href="tel:+13155214510">315-521-4510</a>
-      <a href="https://www.linkedin.com/in/Joseph-Droney" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/joe-droney" target="_blank" rel="noopener">GitHub</a>
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-cta" data-reveal>
+        <span class="kicker">Contact</span>
+        <h2>Let&rsquo;s build<br><span class="gradient-text">something.</span></h2>
+        <p>Open to internships, collaborations, and conversations about product ideas, AR, and building software people enjoy using.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="mailto:jadroney7@gmail.com">Email me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="Joseph-Droney-Resume.pdf" target="_blank" rel="noopener">Download résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Joseph Droney &middot; Rochester &amp; the Finger Lakes, NY</span>
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/Joseph-Droney" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.7 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4V9Z"/></svg> LinkedIn</a></li>
+          <li><a href="https://github.com/joe-droney" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg> GitHub</a></li>
+          <li><a href="mailto:jadroney7@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Email</a></li>
+        </ul>
+      </div>
     </div>
-    <a class="resume-link" href="Resume 4:7:26.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a>
   </footer>
 
-  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
-  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-  <script>
-    document.querySelectorAll('.open-motioncraft').forEach((link) => {
-      link.addEventListener('click', (event) => {
-        event.preventDefault();
-        window.open(link.href, '_blank', 'noopener');
-      });
-    });
-  </script>
-  <script type="text/babel">
-    const { useState, useEffect, useMemo } = React;
-
-    const ROWS = 5;
-    const COLS = 8;
-    const TOTAL_TIME = 120;
-
-    const createPlot = () => ({ status: 'empty', progress: 0 });
-
-    const formatTime = (seconds) => {
-      const mins = Math.floor(seconds / 60);
-      const secs = seconds % 60;
-      return `${mins}:${secs.toString().padStart(2, '0')}`;
-    };
-
-    function FarmingSimApp() {
-      const [plots, setPlots] = useState(() => Array.from({ length: ROWS * COLS }, createPlot));
-      const [score, setScore] = useState(0);
-      const [highScore, setHighScore] = useState(0);
-      const [timeLeft, setTimeLeft] = useState(TOTAL_TIME);
-      const [running, setRunning] = useState(false);
-      const [rainCooldown, setRainCooldown] = useState(0);
-      const [rainActive, setRainActive] = useState(false);
-      const [message, setMessage] = useState('Plant seeds to start the season.');
-
-      const emptyPlots = useMemo(() => plots.filter((plot) => plot.status === 'empty').length, [plots]);
-      const readyPlots = useMemo(() => plots.filter((plot) => plot.status === 'ready').length, [plots]);
-      const growingPlots = useMemo(() => plots.filter((plot) => plot.status === 'growing').length, [plots]);
-
-      useEffect(() => {
-        if (!running) {
-          return undefined;
-        }
-        const id = setInterval(() => {
-          setTimeLeft((prev) => (prev > 0 ? prev - 1 : 0));
-        }, 1000);
-        return () => clearInterval(id);
-      }, [running]);
-
-      useEffect(() => {
-        if (!running) {
-          return undefined;
-        }
-        const id = setInterval(() => {
-          setPlots((prev) =>
-            prev.map((plot) => {
-              if (plot.status !== 'growing') {
-                return plot;
-              }
-              const increment = rainActive ? 0.45 : 0.18;
-              const nextProgress = Math.min(plot.progress + increment, 1);
-              if (nextProgress >= 1) {
-                return { status: 'ready', progress: 1 };
-              }
-              if (nextProgress !== plot.progress) {
-                return { status: 'growing', progress: nextProgress };
-              }
-              return plot;
-            })
-          );
-        }, 1000);
-        return () => clearInterval(id);
-      }, [running, rainActive]);
-
-      useEffect(() => {
-        if (rainCooldown <= 0) {
-          return undefined;
-        }
-        const id = setInterval(() => {
-          setRainCooldown((prev) => (prev <= 1 ? 0 : prev - 1));
-        }, 1000);
-        return () => clearInterval(id);
-      }, [rainCooldown]);
-
-      useEffect(() => {
-        if (!rainActive) {
-          return undefined;
-        }
-        const id = setTimeout(() => setRainActive(false), 1500);
-        return () => clearTimeout(id);
-      }, [rainActive]);
-
-      useEffect(() => {
-        setHighScore((prev) => (score > prev ? score : prev));
-      }, [score]);
-
-      useEffect(() => {
-        if (timeLeft === 0 && running) {
-          setRunning(false);
-        }
-        if (timeLeft === 0) {
-          setMessage('Time is up! Reset to start a new round.');
-        }
-      }, [timeLeft, running]);
-
-      const plantCrop = () => {
-        if (timeLeft === 0) {
-          setMessage('Season ended. Reset to play again.');
-          return;
-        }
-        if (emptyPlots === 0) {
-          setMessage('All plots are full—harvest to make space.');
-          return;
-        }
-        setPlots((prev) => {
-          const next = prev.slice();
-          const slot = next.findIndex((plot) => plot.status === 'empty');
-          if (slot !== -1) {
-            next[slot] = { status: 'growing', progress: 0.05 };
-          }
-          return next;
-        });
-        if (!running) {
-          setRunning(true);
-        }
-        setMessage('Seed planted! Keep an eye on the field.');
-      };
-
-      const harvestCrop = () => {
-        if (readyPlots === 0) {
-          setMessage('No fully grown crops to harvest yet.');
-          return;
-        }
-        setPlots((prev) => prev.map((plot) => (plot.status === 'ready' ? createPlot() : plot)));
-        setScore((prev) => prev + readyPlots * 10);
-        setMessage(`Harvested ${readyPlots} crop${readyPlots > 1 ? 's' : ''}!`);
-      };
-
-      const triggerRain = () => {
-        if (timeLeft === 0) {
-          setMessage('Season ended. Reset to play again.');
-          return;
-        }
-        if (rainCooldown > 0) {
-          setMessage('Rain cloud is recharging.');
-          return;
-        }
-        if (growingPlots === 0) {
-          setMessage('Plant crops before calling in the rain.');
-          return;
-        }
-        setRainActive(true);
-        setRainCooldown(30);
-        setPlots((prev) =>
-          prev.map((plot) =>
-            plot.status === 'growing' ? { status: 'ready', progress: 1 } : plot
-          )
-        );
-        setMessage('Rain boost! Crops are ready to harvest.');
-      };
-
-      const resetGame = () => {
-        setPlots(Array.from({ length: ROWS * COLS }, createPlot));
-        setScore(0);
-        setTimeLeft(TOTAL_TIME);
-        setRunning(false);
-        setRainCooldown(0);
-        setRainActive(false);
-        setMessage('Fields cleared—ready to plant.');
-      };
-
-      return (
-        <div className={`farming-sim ${rainActive ? 'farming-sim--rain' : ''}`}>
-          <header className="farming-sim__status">
-            <div>
-              <span>Score</span>
-              <strong>{score}</strong>
-            </div>
-            <div>
-              <span>High Score</span>
-              <strong>{highScore}</strong>
-            </div>
-            <div>
-              <span>Time</span>
-              <strong>{formatTime(timeLeft)}</strong>
-            </div>
-            <div>
-              <span>Rain</span>
-              <strong>{rainCooldown > 0 ? `${rainCooldown}s` : 'Ready'}</strong>
-            </div>
-          </header>
-          <div className="farming-sim__controls">
-            <button type="button" onClick={plantCrop} disabled={emptyPlots === 0 || timeLeft === 0}>
-              Plant
-            </button>
-            <button type="button" onClick={harvestCrop} disabled={readyPlots === 0}>
-              Harvest
-            </button>
-            <button
-              type="button"
-              onClick={triggerRain}
-              disabled={rainCooldown > 0 || growingPlots === 0 || timeLeft === 0}
-            >
-              {rainCooldown > 0 ? `Rain (${rainCooldown}s)` : 'Rain'}
-            </button>
-            <button type="button" onClick={resetGame}>
-              Reset
-            </button>
-          </div>
-          <div className="farming-sim__field" role="grid" aria-label="Crop field">
-            {plots.map((plot, index) => (
-              <div
-                key={index}
-                className={`plot plot--${plot.status}`}
-                role="gridcell"
-                aria-label={`Plot ${index + 1}: ${plot.status}`}
-              >
-                <div className="plot__soil" />
-                {plot.status !== 'empty' && (
-                  <div
-                    className="plot__crop"
-                    style={{ height: `${Math.max(plot.progress * 100, 10)}%` }}
-                  />
-                )}
-              </div>
-            ))}
-          </div>
-          <footer className="farming-sim__footer">
-            <p className="farming-sim__message">{message}</p>
-          </footer>
-        </div>
-      );
-    }
-
-    ReactDOM.createRoot(document.getElementById('farming-sim-root')).render(<FarmingSimApp />);
-  </script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
